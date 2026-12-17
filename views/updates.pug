@@ -1,0 +1,19 @@
+html
+  head
+    meta(charset='UTF-8')
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1= title
+    a(href='/') Return to the homepage
+    form(method='post', action='/update-cobj')
+      label(for='name') Name
+      input#name(type='text', name='name', required)
+      br
+      label(for='bio') Bio
+      input#bio(type='text', name='bio')
+      br
+      label(for='species') Species
+      input#species(type='text', name='species')
+      br
+      input(type='submit', value='Create record')

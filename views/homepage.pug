@@ -1,0 +1,20 @@
+html
+  head
+    meta(charset='UTF-8')
+    title= title
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    h1= title
+    a(href='/update-cobj') Add to this table
+    table
+      thead
+        tr
+          th Name
+          th Bio
+          th Species
+      tbody
+        each record in data
+          tr
+            td= record.properties.name
+            td= record.properties.bio
+            td= record.properties.species
